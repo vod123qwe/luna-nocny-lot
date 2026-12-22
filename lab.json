@@ -1,0 +1,33 @@
+{
+  "name": "Łuna",
+  "tagline": "Nocny lot: planszówka solo, w której zapalasz miasta z okna samolotu",
+  "description": "Gra na samolot, w całości offline w jednym pliku. Układasz dzielnice na heksach, połączone grupy rozbłyskują, a magnesy z duty free zmieniają zasady. Osiem lotów, 16 miast, 28 magnesów, lot dnia i paszport z pieczątkami.",
+  "category": "game",
+  "status": "active",
+  "type": "web-static",
+  "tags": [
+    "gra",
+    "planszówka",
+    "offline",
+    "3d",
+    "roguelike"
+  ],
+  "tech": [
+    "html",
+    "js",
+    "three.js"
+  ],
+  "launch": {
+    "file": "index.html",
+    "build": "npm run build",
+    "url": "https://vod123qwe.github.io/luna-nocny-lot/"
+  },
+  "links": {
+    "repo": "https://github.com/vod123qwe/luna-nocny-lot",
+    "live": "https://vod123qwe.github.io/luna-nocny-lot/"
+  },
+  "icon": "gamepad",
+  "accent": "#FFB454",
+  "size": "wide",
+  "notes": "Pierwsza wersja. Do sprawdzenia w ręku: tempo i trudność lotów 5 do 8, dotyk na prawdziwym telefonie."
+}

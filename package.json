@@ -1,0 +1,18 @@
+{
+  "name": "luna-nocny-lot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Łuna: planszówka solo na nocny lot. Działa offline.",
+  "scripts": {
+    "build": "node build.mjs",
+    "balance": "node tools/balance.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/b612-mono": "^5.3.1",
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
