@@ -34,7 +34,7 @@ svg{display:block}
 .round:hover{color:var(--ink);background:rgba(160,190,230,.12)} .round svg{width:22px;height:22px}
 
 /* cyfry, które się przewijają */
-.roll{display:inline-flex;font-variant-numeric:tabular-nums;line-height:1;height:1em;overflow:hidden;vertical-align:bottom}
+.roll{text-shadow:none;filter:drop-shadow(0 0 7px rgba(4,9,18,.8));display:inline-flex;font-variant-numeric:tabular-nums;line-height:1;height:1em;overflow:hidden;vertical-align:bottom}
 .roll .d{display:block;height:1em;width:.5em;text-align:center;overflow:hidden}
 .roll .c{display:block;transition:transform .55s var(--e)} .roll .c b{display:block;height:1em;font-weight:inherit}
 
